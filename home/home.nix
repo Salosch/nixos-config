@@ -25,6 +25,7 @@
     cmatrix
     cava
     tealdeer
+    qpdf
 
     #devtools
     python3
@@ -57,6 +58,11 @@
 
   xdg.configFile."gtk-3.0/settings.ini".force = true;
   xdg.configFile."gtk-4.0/settings.ini".force = true;
+
+  services.udiskie = {
+    enable = true;
+    tray = "auto";
+  };
 
   home.stateVersion = osConfig.system.stateVersion;
 }
