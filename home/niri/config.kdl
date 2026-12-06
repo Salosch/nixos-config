@@ -141,7 +141,6 @@ window-rule {
 
     draw-border-with-background false
 }
-
 // ── Key bindings (German layout) ──────────────────────────────────────────
 binds {
     Mod+Shift+ssharp { show-hotkey-overlay; }
@@ -170,6 +169,10 @@ binds {
     XF86AudioPrev         allow-when-locked=true { spawn-sh "noctalia msg media previous"; }
     XF86MonBrightnessUp   allow-when-locked=true { spawn-sh "noctalia msg brightness-up"; }
     XF86MonBrightnessDown allow-when-locked=true { spawn-sh "noctalia msg brightness-down"; }
+
+    //Vesktop Shortcuts
+    Page_Up {spawn-sh "vesktop --run-shortcut toggleMute";}
+    Page_Down {spawn-sh "vesktop --run-shortcut toggleDeafen";}
 
     // Screenshots (saved to ~/Pictures/Screenshots and copied to the clipboard)
     Mod+Shift+S    { screenshot; }

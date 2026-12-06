@@ -176,7 +176,7 @@ settings_window_translucent = true
     transparency_mode = "soft"
 
     [shell.screenshot]
-    directory = "/home/milas/Pictures/screenshots"
+    directory = "/home/milas/Pictures/Screenshots"
 
 [theme]
 builtin = "Dracula"
