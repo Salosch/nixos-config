@@ -21,6 +21,7 @@
     mission-center
     ffmpeg
     trash-cli
+    vesktop
     simple-scan
     cmatrix
     cava
@@ -30,9 +31,8 @@
     #devtools
     python3
 
-    pkgs-unstable.vesktop
     pkgs-unstable.fetch
-    pkgs-unstable.linux-wallpaperengine
+    pkgs-unstable.linux-wallpaperengined
 
     inputs.llm-agents.packages.${pkgs.stdenv.hostPlatform.system}.claude-desktop
 
