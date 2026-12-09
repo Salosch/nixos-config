@@ -141,6 +141,12 @@ window-rule {
 
     draw-border-with-background false
 }
+
+window-rule {
+    match app-id=r#"^steam_app_"#
+    open-on-output "DP-2"
+}
+
 // ── Key bindings (German layout) ──────────────────────────────────────────
 binds {
     Mod+Shift+ssharp { show-hotkey-overlay; }
