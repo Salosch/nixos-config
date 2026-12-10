@@ -7,7 +7,7 @@ input {
         // Ctrl+Alt+Q = @ and the other AltGr combos come from keyd
         // (hosts/uwumachine/configuration.nix); it works below niri, so nothing to set here.
         xkb {
-            layout "de"
+            layout "de,us"
         }
         numlock
     }
@@ -157,9 +157,10 @@ binds {
     Mod+B hotkey-overlay-title="Browser" {spawn "firefox";}
     Mod+K hotkey-overlay-title="Text Editor" {spawn "kate";}
     Mod+C hotkey-overlay-title="Calculator" { spawn-sh "noctalia msg panel-toggle yuuto/calculator:panel";}
-
     Ctrl+Shift+Escape hotkey-overlay-title="Mission-Center" {spawn "missioncenter";}
+
     Ctrl+F5 repeat=false hotkey-overlay-title="Autoclicker on/off" { spawn "autoclick" "2"; }
+    Mod+F12 { switch-layout "next"; }
 
     Mod+Space hotkey-overlay-title="App launcher" { spawn-sh "noctalia msg panel-toggle launcher"; }
     Mod+Comma hotkey-overlay-title="Noctalia settings" { spawn-sh "noctalia msg settings-toggle"; }
