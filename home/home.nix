@@ -32,7 +32,7 @@
     python3
 
     pkgs-unstable.fetch
-    pkgs-unstable.linux-wallpaperengined
+    pkgs-unstable.linux-wallpaperengine
 
     inputs.llm-agents.packages.${pkgs.stdenv.hostPlatform.system}.claude-desktop
 

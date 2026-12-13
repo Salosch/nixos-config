@@ -1,12 +1,10 @@
-{ pkgs, inputs ,username, ... }:
+{ pkgs-unstable ,username, ... }:
 
 {
 
-  nixpkgs.overlays = [ inputs.millennium.overlays.default ];
-
   programs.steam = {
     enable = true;
-    package = pkgs.millennium-steam;
+    package = pkgs-unstable.steamWithMillennium;
     remotePlay.openFirewall = true;
     localNetworkGameTransfers.openFirewall = true;
   };
