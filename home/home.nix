@@ -27,6 +27,7 @@
     cava
     tealdeer
     qpdf
+    audacity
 
     #devtools
     python3
